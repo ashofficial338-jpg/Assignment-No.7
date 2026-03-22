@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculator & Marks Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Simple Calculator</h1>
+
+<div class="calculator">
+    <input type="number" id="num1" placeholder="Enter number">
+    <input type="number" id="num2" placeholder="Enter number (if needed)">
+
+    <div class="buttons">
+        <button onclick="add()">+</button>
+        <button onclick="subtract()">-</button>
+        <button onclick="multiply()">×</button>
+        <button onclick="divide()">÷</button>
+        <button onclick="square()">x²</button>
+        <button onclick="cube()">x³</button>
+    </div>
+
+    <h3 id="calcResult">Result: </h3>
+</div>
+
+<hr>
+
+<h1>School Marks Calculator</h1>
+
+<div class="marks">
+    <input type="number" id="m1" placeholder="Subject 1">
+    <input type="number" id="m2" placeholder="Subject 2">
+    <input type="number" id="m3" placeholder="Subject 3">
+    <input type="number" id="m4" placeholder="Subject 4">
+    <input type="number" id="m5" placeholder="Subject 5">
+
+    <button onclick="calculateMarks()">Calculate Marks</button>
+
+    <h3 id="total"></h3>
+    <h3 id="percentage"></h3>
+    <h3 id="grade"></h3>
+</div>
+
+<script src="Js.js"></script>
+</body>
+</html>
